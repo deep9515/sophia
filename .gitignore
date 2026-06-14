@@ -1,0 +1,7 @@
+.DS_Store
+
+# Keep original full-size photos local. The public site uses optimized copies in assets/.
+/*.jpeg
+/*.jpg
+/*.JPG
+/*.PNG
